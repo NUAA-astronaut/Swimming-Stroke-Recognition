@@ -1,6 +1,24 @@
-*.i
-*.ii
-*.gpu
-*.ptx
-*.cubin
-*.fatbin
+# 环境变量文件
+.env
+.env.local
+.env.production
+.env.development
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+env/
+
+# PyCharm配置
+.idea/
+*.iml
+
+# 日志、模型权重
+*.log
+*.ckpt
+*.pth

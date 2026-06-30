@@ -1,0 +1,2 @@
+accuracy,best_epoch,checkpoint,f1,model,precision,recall,roc_auc,test_subject
+0.9025735294117647,1,weights\am_dconv_bilstm_sub_1_best.pt,0.8977619704328923,am_dconv_bilstm,0.917624609351197,0.8955766030536736,0.9761451388952314,sub_1
