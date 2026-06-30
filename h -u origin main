@@ -1,0 +1,33 @@
+[33mcommit 36e73a7f0776abbf7334e849d62bf446cc94c9ce[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Declan_Rice <12349619@qq.com>
+Date:   Tue Jun 30 16:56:55 2026 +0800
+
+    上传游泳动作识别项目代码，忽略.env环境配置文件
+
+.gitignore
+README_REPRODUCE.md
+checkpoints/backstroke_1_sub_1_am_dconvbilstm.pt
+dataset.py
+logs/confusion_matrix/am_dconv_bilstm_sub_1.csv
+logs/confusion_matrix/am_dconv_bilstm_sub_1.png
+logs/curves/am_dconv_bilstm_sub_1.png
+logs/history/am_dconv_bilstm_sub_1.csv
+logs/roc/am_dconv_bilstm_sub_1.png
+logs/summary.csv
+loso.py
+main.py
+model/am_dconvbilstm.py
+model/lstm.py
+models/__init__.py
+models/am_dconv_bilstm.py
+models/attention.py
+models/bilstm.py
+models/cnn_bilstm.py
+models/dconv_bilstm.py
+models/lstm.py
+split.py
+test.py
+train.py
+utils.py
+weights/am_dconv_bilstm_sub_1_best.pt
+weights/am_dconv_bilstm_sub_1_best.pt.scaler.pkl
